@@ -1,0 +1,6 @@
+{
+  "name": "TradeLingo",
+  "description": "Gamified Financial & Trading Mastery Platform (www.tradelingo.com) teaching stocks, crypto, options, and technical analysis through interactive micro-lessons and risk-free paper trading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
